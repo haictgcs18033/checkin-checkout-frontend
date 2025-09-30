@@ -1,0 +1,111 @@
+.account-detail-container {
+  padding: 0 40px;
+  h1 {
+    font-weight: bold;
+    color: #f16a23;
+    font-size: 40px;
+  }
+  .btn-edit {
+    border: none;
+    background-color: #f16a23;
+    width: 160px;
+    height: 60px;
+    border-radius: 10px;
+    color: white;
+  }
+  .item-wrapper {
+    display: flex;
+  }
+  .avatar-container,
+  .personal-info,
+  .address {
+    padding: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.22);
+    border-radius: 10px;
+    margin: 30px 0;
+  }
+  .avatar-container {
+    .avatar {
+      img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        margin-right: 40px;
+      }
+      .avatar-info {
+        font-weight: bold;
+        font-size: 32px;
+      }
+      .avatar-info p {
+        margin-bottom: 0;
+      }
+      .avatar-info p:first-child {
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+    }
+  }
+  .personal-info {
+    .personal-info-detail {
+      h2 {
+        font-weight: bold;
+      }
+    }
+    .personal-info-detail p:first-child,
+    .personal-info-detail p:nth-child(3) {
+      font-size: 20px;
+      font-weight: bold;
+      color: rgba(0, 0, 0, 0.5);
+    }
+    .personal-info-detail p:nth-child(2),
+    .personal-info-detail p:nth-child(4) {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .name-department {
+      margin-left: 40px;
+    }
+  }
+  .address {
+    .address-detail {
+      h2 {
+        font-weight: bold;
+      }
+    }
+    .address-detail p:first-child,
+    .personal-info-detail p:nth-child(3) {
+      font-size: 20px;
+      font-weight: bold;
+      color: rgba(0, 0, 0, 0.5);
+    }
+    .address-detail p:nth-child(2),
+    .personal-info-detail p:nth-child(4) {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .city-address {
+      margin-left: 40px;
+    }
+  }
+  .report-container {
+    padding-bottom: 40px;
+    img {
+      width: 30px;
+      height: 30px;
+    }
+    a {
+      color: #f16a23;
+    }
+  }
+}
+.nation-postal p:nth-child(2),
+.nation-postal p:nth-child(4) {
+  font-size: 24px;
+  font-weight: bold;
+}
+.city-address p:nth-child(2),
+.city-address p:nth-child(4) {
+  font-size: 24px;
+  font-weight: bold;
+}

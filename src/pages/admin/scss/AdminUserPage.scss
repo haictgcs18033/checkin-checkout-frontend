@@ -1,0 +1,70 @@
+.admin-user-page {
+  .user-container {
+    margin: 0 30px;
+    h1 {
+      font-weight: bold;
+      color: #f16a23;
+      font-size: 40px;
+      margin-bottom: 0;
+    }
+    .function > * {
+      margin-left: 20px;
+    }
+    .function .btnFunction {
+      width: 200px;
+      height: 50px;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-weight: bold;
+      background-color: #f16a23;
+    }
+    .function .btnCreate {
+      background-color: #089bf5;
+    }
+    .content-container {
+      td {
+        line-height: 30px;
+        button {
+          margin-left: 20px;
+          width: 75px;
+          height: 36px;
+          border: none;
+          font-weight: bold;
+          color: white;
+          border-radius: 10px;
+        }
+        a {
+          display: inline-flex;
+          justify-content: center;
+          align-items: center;
+          width: 75px;
+          height: 36px;
+          color: white;
+          background-color: #089bf5;
+          border-radius: 10px;
+          text-decoration: none;
+        }
+      }
+      td button:nth-child(2) {
+        background-color: red;
+      }
+      .status {
+        height: 36px;
+        line-height: 36px;
+        margin-bottom: 0;
+        border-radius: 10px;
+        padding: 0 10px;
+        font-weight: bold;
+      }
+      .status-working {
+        background-color: rgba(6, 252, 80, 0.22);
+        color: #06fc50;
+      }
+      .status-retirement {
+        background-color: rgba(255, 0, 0, 0.22);
+        color: red;
+      }
+    }
+  }
+}

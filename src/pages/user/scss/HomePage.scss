@@ -1,0 +1,55 @@
+
+.homepage-container {
+  padding: 0 40px;
+  .title-container {
+    .title-section {
+      h1 {
+        font-weight: bold;
+        color: #f16a23;
+        font-size: 40px;
+      }
+    }
+    .function-secion > *:not(:last-child) {
+      margin-right: 10px;
+    }
+    .function-secion {
+      .checkin {
+        width: 160px;
+        height: 50px;
+        border: none;
+        background-color: #f16a23;
+        border-radius: 10px;
+        font-weight: bold;
+        color: white;
+      }
+      .checkout {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        width: 160px;
+        height: 50px;
+        background-color: #f16a23;
+        border-radius: 10px;
+        font-weight: bold;
+        color: white;
+      }
+      .checkin-success {
+        background-color: rgba(6, 252, 80, 0.3);
+        color: #06fc50;
+      }
+      .react-datepicker-wrapper input {
+        height: 50px;
+      }
+    }
+  }
+  .content-container {
+    .view-button {
+      color: #f16a23;
+    }
+    .img-item {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.pagination-container {
+  .btn-pag ,.btn-out{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    color: #f16a23;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    line-height: 22px;
+    font-size: 13px;
+    margin-right: 5px;
+    opacity: 1;
+    transition: 0.5s;
+    
+  }
+  .btn-out {
+      display: none;
+    }
+  .btn-pag:hover {
+    background-color: #f16a23;
+    color: white;
+    cursor: pointer;
+  }
+  .active {
+    background-color: #f16a23;
+    color: white;
+  }
+}

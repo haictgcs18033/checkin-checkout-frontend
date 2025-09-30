@@ -1,0 +1,16 @@
+.dropdown-toggle::after {
+  display: none !important;
+}
+.header-container{
+    padding:0 40px !important;
+    border-bottom: 1px solid rgb(0, 0, 0,0.22);
+    margin-bottom: 40px;
+}
+
+.dropdown-content{
+    .dropdown-toggle{
+        text-decoration: none;
+        font-weight: bold;
+        color: black;
+    }
+}

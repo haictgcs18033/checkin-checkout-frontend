@@ -1,0 +1,60 @@
+.body .wrapper {
+  height: 100%;
+  position: relative;
+  background-color: blue !important;
+}
+.container-login,
+.container-email-sent ,
+.container-reset-password{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0 20px;
+  border-radius: 10px;
+  border: 1px solid black;
+  width: 450px;
+  height: 453px;
+  .logo-img {
+    width: 100%;
+    height: 150px;
+  }
+  .login-btn ,.reset-btn{
+    width: 100%;
+    height: 38px;
+    border: none;
+    border-radius: 0.375rem;
+    background-color: #f16a23;
+    font-weight: bold;
+    color: white;
+  }
+  a {
+    width: 100%;
+    text-align: right;
+  }
+}
+//   Email Sent Styling
+.container-email-sent{
+    .email{
+       .form-control{
+        margin-top: 40px;
+       }
+       .error-validation{
+        margin-bottom: 0;
+       }
+    }
+     .reset-btn{
+            margin-top: 40px;
+        }
+}
+.container-reset-password > *{
+    margin-bottom: 30px;
+   
+}
+.container-reset-password img{
+    margin-bottom: 10px;
+}
+.error-validation{
+    color: red;
+    margin-top: 10px;
+}

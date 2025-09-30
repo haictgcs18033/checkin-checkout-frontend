@@ -1,0 +1,8 @@
+//Override default Bootstrap variables BEFORE importing Bootstrap
+$primary: #F16A23;
+$secondary: #ff5722;
+$success: #22c55e;
+$danger: #dc2626;
+
+// Import Bootstrap
+@import "../node_modules/bootstrap/scss/bootstrap.scss";

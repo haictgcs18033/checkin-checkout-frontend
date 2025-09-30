@@ -1,0 +1,80 @@
+.content {
+  height: 100vh;
+  overflow: scroll;
+}
+
+.user-detail-container {
+  margin: 0 30px;
+  h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #f16a23;
+  }
+  .user-detail-info {
+    padding: 30px;
+    border: 1px solid rgb(0, 0, 0, 0.5);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    .avatar {
+      img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+      }
+    }
+    .user-info {
+      label {
+        font-weight: bold;
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+    }
+    .user-info > * {
+      margin-bottom: 20px;
+    }
+    .user-info{
+        .department-position{
+            .department .title,.position .title,.status .title{
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .department button,.position button,.status button{
+                width: 135px;
+                height: 45px;
+                border: none;
+                background-color: white;
+                border: 1px solid #dee2e6;
+                border-radius: 10px;
+                text-align: left;
+                padding: 0 10px;
+            }
+        }
+        
+    }
+  }
+
+  .account-detail-container {
+    padding: 0;
+  }
+  .navigation-group{
+    
+    button,a{
+        width: 105px;
+        height: 40px;
+        border-radius: 10px;
+        font-weight: bold;
+        background-color: #089BF5;
+        border: none;
+        color: white;
+    }
+    a{
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+       text-decoration: none;
+       border: 1px solid #089BF5;
+       color:  #089BF5;
+       background: white;
+    }
+  }
+}

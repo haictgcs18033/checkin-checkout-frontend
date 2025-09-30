@@ -1,0 +1,28 @@
+.error-page-container{
+    height: 100vh;
+    text-align: center;
+    .error-page-wrapper > *{
+        margin-bottom: 30px;
+    }
+    h3,p{
+        font-weight: bold;
+        color: #f16a23;
+        font-size: 24px;
+    }
+    h1{
+         font-weight: bold;
+        font-size: 40px;
+    }
+    p{
+        color: rgb(0,0,0,0.5);
+    }
+    button{
+        width: 160px;
+        height: 50px;
+        border: none;
+        background: #f16a23;
+        font-weight: bold;
+        color: white;
+        border-radius: 10px;
+    }
+}
